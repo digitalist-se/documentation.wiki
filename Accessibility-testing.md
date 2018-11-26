@@ -1,0 +1,1 @@
+[There is a intranet documentation](https://sites.google.com/digitalistgroup.com/accessibility-seo-webanalytics)
