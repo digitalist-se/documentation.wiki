@@ -1,0 +1,17 @@
+Digitalist has a set of browsers you must support. 
+
+So make sure they have been tested. If testing time is not accounted for in the project Client manager needs to adjust budget for that.
+
+# Browsers to support
+> Updated 2018-12-05
+
+## Desktop
+IE11 _(on Windows 8.1)_
+Chrome _(on Mac and Windows)_
+
+## Mobile
+
+## Tablets
+
+## Results in HIWT
+Make sure you add all the tested browsers and result in **How it was tested** in Jira.
