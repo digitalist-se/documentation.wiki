@@ -6,8 +6,8 @@ So make sure they have been tested. If testing time is not accounted for in the 
 > Updated 2018-12-05
 
 ## Desktop
-IE11 _(on Windows 8.1)_
-Chrome _(on Mac and Windows)_
+* IE11 _(on Windows 8.1)_
+* Chrome _(on Mac and Windows)_
 
 ## Mobile
 
