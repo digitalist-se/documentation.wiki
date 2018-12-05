@@ -14,4 +14,4 @@ Chrome _(on Mac and Windows)_
 ## Tablets
 
 ## Results in HIWT
-Make sure you add all the tested browsers and result in **How it was tested** in Jira.
+Make sure you add all the tested browsers and result in [How it was tested](https://github.com/nodeone/documentation/wiki/How-it-was-tested) in Jira.
