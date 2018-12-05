@@ -12,6 +12,7 @@ So make sure they have been tested. If testing time is not accounted for in the 
 * Chrome
 * Firefox
 * Safari
+* Edge
 
 ## Mobile
 * Chrome on Android
