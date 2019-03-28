@@ -4,4 +4,5 @@ Here we will have a quick guide with most common things we use and links to docu
 
 # Logs in Lando
 [Lando documentation for Logs](https://docs.devwithlando.io/cli/logs.html)
+
 `lando logs -t -f`
