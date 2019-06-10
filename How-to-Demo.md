@@ -13,7 +13,8 @@ The background to the tickets (the “why” and usually the value to stakeholde
 * Who is your audience? (try and put yourself in their shoes)
 * What is the background to the ticket? (helps everyone to understand the aim of the ticket)
 * Where am I testing/demonstrating this? (url or environment)
-* Do I need to add test data (Users, Values, spreadsheets, links etc.)? // Important!
+* Do I need to add test data (Users, Values, spreadsheets, links etc.)? 
+* What priviliges are needed for the ticket, and where? (editor, admin, user1, member... etc)
 * Where is this used (only here or several places)?
 * Did I change anything that is used elsewhere that we should also check still works?
 
@@ -25,12 +26,10 @@ The background to the tickets (the “why” and usually the value to stakeholde
 * Where practical write the HTD when you start the ticket. (If we used TDD then that would be obligatory)
 * Keep the HTD up to date. Try it yourself. // Really! 
 * Consider the scope of what you have done.  A simple “also test ……..” will do
+* Test by yourself with Internet Explorer 11 before sending your ticket over to testing
 
 **Don’t**
 * Use fluffy descriptions e.g. “go to the place where you set  “xxxxxx”   This is often due to the HTD being written before the ticket is started so there isn’t a url (needs updating)
 * Never put dot . in the HTD.  Everyone's time is precious also testers.  We will reject it out of hand in any case.
 * Put the bare minimum in to get the ticket moved. You are doing yourself and the beautiful code you produce an injustice
 * Hold on to all the tickets for a release and write all the HtD all at once. This makes the workload for QA more uneven since we get a huge blob of tickets to test at once instead of getting them in small bursts.
-
-
-
