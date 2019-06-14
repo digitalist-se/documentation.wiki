@@ -9,7 +9,7 @@ To enable a healthy workflow for both the team and QA:
 * please move tickets to test when finished 
 * not all of the sprint's tickets at once if you can help it 
 <br>
-read more on the QA site [here](https://sites.google.com/digitalistgroup.com/qa-circle/sending-tickets-to-test) /*
+read more on the QA site [here](https://sites.google.com/digitalistgroup.com/qa-circle/sending-tickets-to-test)
 
 ## Write a good How to Demo (HTD)
 Tickets without a clear HTD can and will be rejected outright. The HTD should be clear enough so that someone without prior knowledge can test the ticket (There are exceptions, but these are exceptions and not the rule)
