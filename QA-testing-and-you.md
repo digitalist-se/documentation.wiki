@@ -29,5 +29,5 @@ If you are testing a ticket, you **must** include information about how you test
 * Expected result(s)
 * Result
 <br>
-There is an applescript (mac) that automates writing the HWT. It resides in the selenium repo, ask the QA team for details. <br>
-read more on the QA site [here](https://sites.google.com/digitalistgroup.com/qa-circle/hwt-how-it-was-tested)
+There is an applescript (mac) that automates writing the HWT. It resides in the selenium repo, ask the QA team for details. <br>read 
+more on the QA site [here](https://sites.google.com/digitalistgroup.com/qa-circle/hwt-how-it-was-tested)
