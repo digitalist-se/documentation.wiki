@@ -15,7 +15,7 @@ To enable a healthy workflow for both the team and QA:
 ## Write a good How to Demo (HTD)
 Tickets without a clear HTD can and will be rejected outright. The HTD should be clear enough so that someone without prior knowledge can test the ticket (There are exceptions, but these are exceptions and not the rule)
 <br>
-read more on the QA site [here](https://sites.google.com/digitalistgroup.com/qa-circle/startsida)
+read more on the QA site [here](https://sites.google.com/digitalistgroup.com/qa-circle/htd-how-to-demo)
 
 
 ## Write a good How it was Tested (HWT)
@@ -30,4 +30,4 @@ If you are testing a ticket, you **must** include information about how you test
 * Result
 <br>
 There is an applescript (mac) that automates writing the HWT. It resides in the selenium repo, ask the QA team for details. <br>
-// todo, put HWT on the QA Google site
+read more on the QA site [here](https://sites.google.com/digitalistgroup.com/qa-circle/hwt-how-it-was-tested)
