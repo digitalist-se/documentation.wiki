@@ -33,4 +33,5 @@ If you are testing a ticket, you **must** include information about how you test
 <br>
 There is an applescript (mac) that automates writing the HWT. It resides in the selenium repo, ask the QA team for details. <br>
 
+There is also a shellscript that speeds up writing a HWT. This script resides in the selenium repo. <br>
 read more on the QA site [here](https://sites.google.com/digitalistgroup.com/qa-circle/hwt-how-it-was-tested)
